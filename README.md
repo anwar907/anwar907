@@ -64,11 +64,11 @@
 ### 📕 Blog Post
 
 <!-- BLOG-POST-LIST:START -->
+- [How to Make Your Own Website: Domain, Hosting and Going Live](https://kuasaiteknologi.com/blog/cara-membuat-website-sendiri-dengan-domain-dan-hosting/)
+- [Examples of Computer Hardware: Input, Processing, Output and Storage](https://kuasaiteknologi.com/blog/contoh-perangkat-keras-komputer-input-proses-output-dan-penyimpanan/)
+- [What Is Brainware? Types, Roles and Everyday Examples](https://kuasaiteknologi.com/blog/pengertian-brainware-jenis-tugas-dan-contohnya/)
 - [Implement BlocObserver to Debug and Understand State Management Flow](https://kuasaiteknologi.com/blog/implement-blocobserver-untuk-debug-dan-mengetahui-proses-state-management-bekerja/)
 - [Introduction to the Dart Programming Language](https://kuasaiteknologi.com/blog/pengenalan-bahasa-pemrograman-dart/)
-- [Understanding Unit, Widget, and Integration Testing in Flutter](https://kuasaiteknologi.com/blog/mengenal-unit-test-widget-test-integration-test-pada-flutter/)
-- [Complete Guide to TDD &lpar;Test-Driven Development&rpar; in the AI Era](https://kuasaiteknologi.com/blog/apa-itu-tdd-test-driven-development/)
-- [Understanding Node.js Architecture](https://kuasaiteknologi.com/blog/understanding-nodejs-architecture-works/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🔥 Contribution Stats
