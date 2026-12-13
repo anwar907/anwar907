@@ -64,11 +64,11 @@
 ### 📕 Blog Post
 
 <!-- BLOG-POST-LIST:START -->
+- [Web App vs Mobile App vs PWA: Which Should You Build First?](https://kuasaiteknologi.com/blog/web-app-vs-mobile-app-vs-pwa/)
 - [How to Make Your Own Website: Domain, Hosting and Going Live](https://kuasaiteknologi.com/blog/cara-membuat-website-sendiri-dengan-domain-dan-hosting/)
 - [Examples of Computer Hardware: Input, Processing, Output and Storage](https://kuasaiteknologi.com/blog/contoh-perangkat-keras-komputer-input-proses-output-dan-penyimpanan/)
 - [What Is Brainware? Types, Roles and Everyday Examples](https://kuasaiteknologi.com/blog/pengertian-brainware-jenis-tugas-dan-contohnya/)
 - [Implement BlocObserver to Debug and Understand State Management Flow](https://kuasaiteknologi.com/blog/implement-blocobserver-untuk-debug-dan-mengetahui-proses-state-management-bekerja/)
-- [Introduction to the Dart Programming Language](https://kuasaiteknologi.com/blog/pengenalan-bahasa-pemrograman-dart/)
 <!-- BLOG-POST-LIST:END -->
 
 ### 🔥 Contribution Stats
